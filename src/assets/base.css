@@ -1,0 +1,4 @@
+/* Injecting Tailwind classes into our project through the directives below*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
